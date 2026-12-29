@@ -27,4 +27,4 @@ End-to-end credit card fraud detection dashboard built in **Power BI Desktop** o
 ## How to View
 1. Clone or download this repository from [github.com/aditya2634](https://github.com/aditya2634).
 2. Open `Credit_Card_Fraud_Dashboard.pbix` in **Power BI Desktop**.
-3. If prompted for data source refresh, point it to `Screenshot%202026-12-23%20205717.png`.
+3. If prompted for data source refresh, point it to `fraud_data_for_powerbi.csv`.
