@@ -1,9 +1,8 @@
 # Credit Card Fraud Detection Dashboard (Power BI)
 
-End-to-end credit card fraud detection dashboard built in **Power BI Desktop** over Python-preprocessed transaction data (`creditedcard_powerbi.csv`), featuring DAX KPI measures, hourly/amount-range risk breakdowns, and interactive `transaction_type` cross-filtering.
+End-to-end credit card fraud detection dashboard built in **Power BI Desktop** over Python-preprocessed transaction data (`fraud_data_for_powerbi.csv`), featuring DAX KPI measures, hourly/amount-range risk breakdowns, and interactive `transaction_type` cross-filtering.
 
-![Credit Card Fraud Detection Dashboard](dashboard.png)
-
+![Credit Card Fraud Detection Dashboard](Screenshot%202026-12-23%20205717.png)
 ## Key KPIs
 * **Total Transactions (`Total_Txns`):** ~5K
 * **Fraud Count:** 98
@@ -28,4 +27,4 @@ End-to-end credit card fraud detection dashboard built in **Power BI Desktop** o
 ## How to View
 1. Clone or download this repository from [github.com/aditya2634](https://github.com/aditya2634).
 2. Open `Credit_Card_Fraud_Dashboard.pbix` in **Power BI Desktop**.
-3. If prompted for data source refresh, point it to `creditedcard_powerbi.csv`.
+3. If prompted for data source refresh, point it to `Screenshot%202026-12-23%20205717.png`.
