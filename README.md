@@ -22,7 +22,7 @@ End-to-end credit card fraud detection dashboard built in **Power BI Desktop** o
 ## Repository Contents
 * `Credit_Card_Fraud_Dashboard.pbix` — Saved Power BI report
 * `creditedcard_powerbi.csv` — Dataset used for reporting
-* `dashboard.png` — Final clean dashboard screenshot
+* `Screenshot 2026-12-23 205717.png` — Final clean dashboard screenshot
 * `README.md` — Project overview and documentation
 
 ## How to View
