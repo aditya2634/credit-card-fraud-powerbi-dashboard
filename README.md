@@ -12,7 +12,7 @@ End-to-end credit card fraud detection dashboard built in **Power BI Desktop** o
 ## Dashboard Visuals & DAX
 * **KPI Cards:** `Total_Txns`, `Fraud count`, `Fraud Rate %`, and `Fraud amounts`
 * **Amount Concentration:** Horizontal bar chart of `Fraud Count` by `Amount_Range` (highest concentration in `1001–5000`)
-* **Hourly Trend:** Line chart of `Fraud Count` by `Hour` (derived from `time` via Python preprocessing)
+* **Hourly Trend:** Column chart of `Fraud Count` by `Hour` (derived from `time` via Python preprocessing)
 * **Volume Breakdown:** Donut chart comparing `Normal` vs. `Fraud` transaction amounts with cross-filtering
 
 ## Data Preprocessing (Python / VS Code)
